@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ecommerce_youtube_api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BANNER\BANNER.csproj" />
+    <ProjectReference Include="..\BRAND\BRAND.csproj" />
+    <ProjectReference Include="..\CATEGORY\CATEGORY.csproj" />
+    <ProjectReference Include="..\COLOR\COLOR.csproj" />
+    <ProjectReference Include="..\DAL\DAL.csproj" />
+    <ProjectReference Include="..\NEWSLETTER\NEWSLETTER.csproj" />
+    <ProjectReference Include="..\ORDER\ORDER.csproj" />
+    <ProjectReference Include="..\PRODUCT\PRODUCT.csproj" />
+    <ProjectReference Include="..\PROMOTION\PROMOTION.csproj" />
+    <ProjectReference Include="..\SIZE\SIZE.csproj" />
+    <ProjectReference Include="..\TAG\TAG.csproj" />
+    <ProjectReference Include="..\USER\USER.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Images\" />
+  </ItemGroup>
+
+</Project>
